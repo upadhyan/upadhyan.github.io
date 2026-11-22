@@ -528,11 +528,21 @@ ninja.data = [{
           description: "",
           section: "Coffee",handler: () => {
               window.location.href = "/coffee/rogue_wave_bensa_bekele/";
+            },},{id: "coffee-favourite-pear",
+          title: 'Favourite Pear',
+          description: "",
+          section: "Coffee",handler: () => {
+              window.location.href = "/coffee/rosso_favourite_pear/";
             },},{id: "coffee-loverboy",
           title: 'Loverboy',
           description: "",
           section: "Coffee",handler: () => {
               window.location.href = "/coffee/rosso_loverboy/";
+            },},{id: "coffee-second-slice",
+          title: 'Second Slice',
+          description: "",
+          section: "Coffee",handler: () => {
+              window.location.href = "/coffee/rosso_second_slice/";
             },},{id: "coffee-santa-isabel",
           title: 'Santa Isabel',
           description: "",
