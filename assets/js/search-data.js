@@ -523,6 +523,11 @@ ninja.data = [{
           description: "",
           section: "Coffee",handler: () => {
               window.location.href = "/coffee/quebraditas_blackberry/";
+            },},{id: "coffee-la-riviera-purple-passion",
+          title: 'La Riviera Purple Passion',
+          description: "",
+          section: "Coffee",handler: () => {
+              window.location.href = "/coffee/reboot_purple_passion/";
             },},{id: "coffee-bensa-bekele-yutute",
           title: 'Bensa Bekele Yutute',
           description: "",
