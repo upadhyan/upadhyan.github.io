@@ -3,5 +3,7 @@ layout: page
 ---
 {{ content }}
 {% assign shelf_collection = site[page.collection] %}
-{% include collection-shelf.liquid collection=shelf_collection date_key='roasted' kind='coffee' %}
-{% include coffee-origins.liquid %}
+<div class="coffee-shelf-layout">
+  {% include coffee-origins.liquid %}
+  {% include collection-shelf.liquid collection=shelf_collection date_key='roasted' kind='coffee' %}
+</div>

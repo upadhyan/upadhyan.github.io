@@ -133,15 +133,18 @@
     color: var(--global-theme-color);
   }
 }
+.coffee-shelf-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 2.5rem;
+}
 .coffee-origins {
   --origin-0: #e4e7eb;
   --origin-1: #d3d7f3;
   --origin-2: #999fda;
   --origin-3: #666cb0;
   --origin-4: #353b79;
-  margin-top: 4rem;
-  padding-top: 2.5rem;
-  border-top: 1px solid var(--global-divider-color);
 }
 html[data-theme="dark"] .coffee-origins {
   --origin-0: #35383f;
@@ -222,6 +225,23 @@ html[data-theme="dark"] .coffee-origins {
 @media (max-width: 1000px) {
   .shelf-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 992px) {
+  .coffee-shelf-layout {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+  .coffee-origins {
+    position: sticky;
+    top: 4.5rem;
+    max-height: calc(100dvh - 9rem);
+    overflow-y: auto;
+  }
+  .collection-shelf--coffee .shelf-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .origin-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 760px) {
