@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "See my full CV by clicking the PDF above.",
+          description: "PhD Candidate in Mechanical and Industrial Engineering, University of Toronto.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -602,6 +602,17 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-i-m-happy-to-announce-i-ll-be-teaching-the-machine-learning-i-amp-amp-ii-workshops-for-the-2026-data-science-institute-s-summer-undergraduate-data-science-program-on-may-8th-2026",
           title: 'I’m happy to announce I’ll be teaching the Machine Learning I &amp;amp;amp; II...',
+          description: "",
+          section: "News",},{id: "news-literati-towards-anytime-optimal-shape-generalized-trees-via-ao-accepted-at-neurips-2026",
+          title: 'Literati: Towards Anytime Optimal Shape Generalized Trees via AO* Accepted at NeurIPS 2026...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_5/";
+            },},{id: "news-i-m-happy-to-announce-that-i-received-the-edwin-edward-hart-graduate-award-5-000-in-recognition-of-my-doctoral-research-at-the-university-of-toronto-tada",
+          title: 'I’m happy to announce that I received the Edwin Edward Hart Graduate Award...',
+          description: "",
+          section: "News",},{id: "news-catch-me-at-neurips-26-presenting-our-work-literati-towards-anytime-optimal-shape-generalized-trees-via-ao",
+          title: 'Catch me at NeurIPS ‘26 presenting our work “Literati: Towards Anytime Optimal Shape...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
