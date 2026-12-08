@@ -1,50 +1,66 @@
-<ul class="card-text font-weight-light list-group list-group-flush">
-  {% assign work = data[1] | sort: 'startDate' | reverse %}
-  {% for content in work %}
-    <li class="list-group-item">
-      <div class="row">
-        <div class="col-xs-2 cl-sm-2 col-md-2 text-center date-column">
-          {% if content.startDate %}
-            {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
-            {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
-            {% assign date = startDate | append: ' - ' %}
-            {% assign date = date | append: endDate %}
-          {% else %}
-            {% assign date = '' %}
+{% assign entries = include.entries | default: data[1] %}
+<ul class="cv-entry-list">
+  {% for content in entries %}
+    {% if content.date and content.date != '' %}
+      {% assign display_date = content.date %}
+    {% elsif content.startDate and content.startDate != '' %}
+      {% assign startDate = content.startDate | split: '-' | slice: 0, 2 | join: '.' %}
+      {% assign endDate = content.endDate | split: '-' | slice: 0, 2 | join: '.' | default: 'Present' %}
+      {% assign display_date = startDate | append: ' – ' | append: endDate %}
+    {% else %}
+      {% assign display_date = '' %}
+    {% endif %}
+
+    <li class="cv-entry">
+      <div class="cv-entry-grid">
+        <div class="cv-entry-meta">
+          {% if display_date != '' %}
+            <span class="cv-date-badge">{{ display_date }}</span>
           {% endif %}
-          <table class="table-cv">
-            <tbody>
-              <tr>
-                <td>
-                  <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px"> {{ date }} </span>
-                </td>
-              </tr>
-              {% if content.location %}
-                <tr>
-                  <td>
-                    <p class="location">
-                      <i class="fa-solid fa-location-dot iconlocation"></i>
-                      {{ content.location }}
-                    </p>
-                  </td>
-                </tr>
-              {% endif %}
-            </tbody>
-          </table>
+          {% if content.location and content.location != '' %}
+            <span class="cv-location">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>{{ content.location }}</span>
+            </span>
+          {% endif %}
         </div>
-        <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
-          <h6 class="title font-weight-bold ml-1 ml-md-4">
-            <a href="{{ content.url }}">{{ content.position }}</a>
-          </h6>
-          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ content.name }}</h6>
-          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem; font-style: italic">{{ content.summary }}</h6>
-          <ul class="items">
-            {% for item in content.highlights %}
-              <li>
-                <span class="item">{{ item }}</span>
-              </li>
-            {% endfor %}
-          </ul>
+
+        <div class="cv-entry-body">
+          <div class="cv-entry-heading">
+            <h3 class="cv-entry-title" data-toc-skip>
+              {% if content.url and content.url != '' %}
+                <a href="{{ content.url }}" target="_blank" rel="noopener noreferrer">{{ content.position }}</a>
+              {% else %}
+                {{ content.position }}
+              {% endif %}
+            </h3>
+            {% if content.name and content.name != '' %}
+              <p class="cv-entry-org">{{ content.name }}</p>
+            {% endif %}
+            {% if content.summary and content.summary != '' %}
+              <p class="cv-entry-summary">{{ content.summary }}</p>
+            {% endif %}
+          </div>
+
+          {% if content.highlights and content.highlights.size > 0 %}
+            <ul class="cv-highlights">
+              {% for item in content.highlights %}
+                <li>
+                  {% if item.text %}
+                    <span>{{ item.text }}</span>
+                    {% if item.linkUrl and item.linkUrl != '' %}
+                      <a href="{{ item.linkUrl }}" target="_blank" rel="noopener noreferrer" class="cv-inline-link">
+                        <span>{{ item.linkLabel | default: 'Link' }}</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                      </a>
+                    {% endif %}
+                  {% else %}
+                    {{ item }}
+                  {% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
         </div>
       </div>
     </li>

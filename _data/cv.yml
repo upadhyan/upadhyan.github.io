@@ -3,86 +3,116 @@
   contents:
     - name: Full Name
       value: Nakul Upadhya
-    - name: Languages
-      value: English, German
+    - name: Email
+      value: nakul.upadhya@mail.utoronto.ca
+    - name: Website
+      value: <a href="https://upadhyan.github.io/">upadhyan.github.io</a>
+    - name: Phone
+      value: (678) 427-7585
+    - name: Location
+      value: Toronto, ON, CA
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Toronto, Toronto, ON, CA
-      year: 2027
+    - title: PhD in Mechanical and Industrial Engineering
+      institution: University of Toronto (St. George), Toronto, ON, CA
+      year: Aug. 2022 – Current (Est. 2027)
       description:
-        - Advisor: Prof. Eldan Cohen
-    - title: Bachelor of Science in Industrial Engineering
-      institution: Purdue University, West Lafayette, IN, US 
-      year: 2022
-      description:
-        - Minor in Computer Science
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
+        - 'Advisor: Eldan Cohen (<a href="https://optimal.mie.utoronto.ca/Home">OptiMaL Lab @ UofT</a>)'
+        - "Thesis: Shape Generalized Trees: Foundations and Induction Algorithms"
+        - "Research Areas: Explainable AI, Model-Based Interpretability, Deep Learning"
+        - title: Awards
           contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+            - Mitacs Accelerate ($10,000)
+            - Edwin Edward Hart Graduate Award ($5,168.97)
+            - 2026 SGS Conference Grant ($1,300)
+            - 2024 MIE Grad. Research Symposium 1st Place Poster Presentation ($500)
+            - 2026 MIE Grad. Research Symposium - 3rd Place Oral Presentation ($200)
+    - title: Bachelors of Science in Industrial Engineering
+      institution: Purdue University, West Lafayette, IN, US
+      year: Aug. 2018 – May 2022
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
+- title: Publications
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Shape Generalized Trees
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - '<strong>Upadhya, N.</strong>, Cohen, E. (2026). Literati: Towards Anytime Optimal Shape Generalized Trees via AO*. <em>40th Conference on Neural Information Processing Systems</em>. <a href="https://arxiv.org/abs/2609.09299">[paper]</a> <a href="https://github.com/upadhyan/literati">[code]</a>'
+        - '<strong>Upadhya, N.</strong>, Cohen, E. (2025). Empowering Decision Trees via Shape Function Branching. <em>39th Conference on Neural Information Processing Systems</em>. <a href="https://arxiv.org/abs/2510.19040">[paper]</a> <a href="https://github.com/optimal-uoft/Empowering-DTs-via-Shape-Functions">[code]</a>'
+    - title: Generalized Additive Models
       items:
-        - Description 1.
-        - Description 2.
+        - "<strong>Upadhya, N.</strong>, Ling, Z., Aoyama, T., Yano, K., Cohen, E. (2026). Interpretable Prediction of Product Quality Via Sparse Multi-Task Additive Models. <em>Preprint Submitted to Computers and Industrial Engineering</em>."
+        - '<strong>Upadhya, N.</strong>, Cohen, E. (2024). NeurCAM: Interpretable Neural Clustering via Additive Models. <em>27th European Conference on Artificial Intelligence</em>. <a href="https://arxiv.org/abs/2408.13361">[paper]</a> <a href="https://github.com/optimal-uoft/neurcam">[code]</a>'
+    - title: Other
+      items:
+        - 'Song, Q. C., Shin, H. J., <strong>Upadhya, N.</strong>, &amp; Teo, T. (2023). Technology and Measurement in Asia. <em>Technology and Measurement around the Globe</em>. Cambridge University Press. <a href="https://www.researchgate.net/profile/Q-Chelsea-Song/publication/375469774_Technology_and_Measurement_in_Asia/links/667196e0b769e7691940a45f/Technology-and-Measurement-in-Asia.pdf">[paper]</a>'
 
-- title: Other Interests
+- title: Professional Experience
+  type: time_table
+  contents:
+    - title: PhD Researcher – Industry Partner
+      institution: GEMINI Medicine, Toronto, ON, CA
+      year: March 2024 – Present
+      description:
+        - Developed an XGBoost model to predict inpatient delirium, achieving strong predictive performance using only 10 clinical features identified via iterative feature selection.
+        - 'Evaluated in Canada''s largest clinical trial of an AI system, with approximately 4,000 patients enrolled to date and a projected cohort of 15,000 patients across 13 hospitals. <a href="https://unityhealth.to/2026/08/gemini-launches-ai-assisted-trial-prevent-delirium-across-13-ontario-hospitals/">[link]</a>'
+        - Conducted algorithmic fairness analyses across Ontario Marginalization Index (ON-Marg) dimensions, mitigating equalized-odds disparities between advantaged and disadvantaged patient subgroups.
+        - Benchmarking the performance and fairness of Tabular Foundation Models such as Kumo-Tabular and TabPFN on a variety of clinical outcomes.
+    - title: PhD Researcher – Industry Partner
+      institution: Konica Minolta, Toronto, ON, CA
+      year: Aug. 2022 – June 2025
+      description:
+        - Developed a full end-to-end quality prediction system using multivariate sensor time-series data, including a novel multi-task Neural GAM architecture for ordinal defect forecasting.
+        - Built a correlation-graph-based feature reduction pipeline that removed redundant sensors and improved both model sparsity and interpretability.
+        - Designed and deployed interactive analytics dashboards that delivered real-time predictions and feature-level shape-function explanations to manufacturing engineers.
+    - title: Data Scientist (Intern)
+      institution: Kohl's Technology, Menomonee Falls, WI, USA
+      year: May 2022 – Aug. 2022
+      description:
+        - Collaborated with the procurement and supply chain teams to develop integer programs for inventory allocation across all 512 Kohl's stores.
+        - Designed an automated customer segmentation engine leveraging T-SNE and Mini-Batch K-Means to provide valuable insights to the sales and marketing divisions.
+        - Deployed machine learning and optimization algorithms using Google Cloud Platform services such as Vertex AI and BigQuery.
+    - title: Supply Chain Analyst (Intern)
+      institution: Whirlpool Corporation, Benton Harbor, MI, USA
+      year: May 2021 – Aug. 2021
+      description:
+        - Led requirement gathering sessions with cross-functional teams of process owners for Lodestar – the new manufacturing execution system responsible for managing the production of over 25 million units a year.
+        - Developed and implemented data visualization dashboards displaying scheduling and yield information for work center team leaders across all 9 Whirlpool plants in North America.
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Technical Facilitator - Deep Learning
+      institution: Data Science Institute, Toronto, ON, CA
+      year: January 2026 – Current
+      description:
+        - Designed and developed curriculum and instructional materials for the Deep Learning module of the DSI MicroCertificates Program, spanning foundational to state-of-the-art topics.
+        - Delivered lectures on core deep learning concepts including optimization and learning theory (ex. gradient descent, regularization), computer vision architectures (ex. YOLO, Vision Transformers), and large language model architectures (ex. BERT, GPT).
+        - Coordinated a team of teaching assistants to ensure smooth course delivery, including assignment grading, student support, and logistics.
+
+- title: Other Instructional Experience
+  type: nested_list
+  contents:
+    - title: Department of Mechanical and Industrial Engineering, University of Toronto (Toronto, ON, CA)
+      items:
+        - MIE 370 - Introduction to Machine Learning | Tutorial TA | Fall 2026
+        - MIE 223 - Data Science | Tutorial TA | Winter 2025/2026
+        - MIE 350 - Design and Analysis of Information Systems | Lab TA | Fall 2022/2023
+        - MIE 253/353 - Data Modeling | Lab TA | Winter 2023, Fall 2024/2025
+    - title: Data Science Institute, University of Toronto (Toronto, ON, CA)
+      items:
+        - DSI-CARTE Machine Learning Bootcamp | Lab TA | Summer 2023-2025, Fall 2023
+        - DSI-CARTE Post-Doctoral Deep Learning Bootcamp | Lab TA | Summer 2023
+    - title: Centre for Analytics & AI Engineering (CARTE), University of Toronto (Toronto, ON, CA)
+      items:
+        - M-Lab (Mitsubishi) AI Workshop | Lab Instructor & Content Developer | Fall 2025
+        - Enbridge AI Bootcamp | Lab Instructor & Content Developer | Fall 2023
+
+- title: Academic Service
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - NeurIPS 2026 Evaluations and Datasets Track Reviewer
+    - ICLR 2027 Main Track Reviewer
+    - UofT Undergraduate Research Students' Association Graduate Mentor
+    - AAAI 2027 Deploying AI Workshop Reviewer

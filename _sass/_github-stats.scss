@@ -1,9 +1,13 @@
 .github-stats {
+  --gh-tile-bg: rgba(60, 65, 51, 0.04);
+  --gh-tile-hover-bg: rgba(181, 9, 172, 0.07);
+  --gh-tile-hover-border: rgba(181, 9, 172, 0.28);
+
   display: flow-root;
   margin: 1.75rem 0 2rem;
   padding: 1.25rem;
   border: 1px solid var(--global-divider-color);
-  border-top: 3px solid #b509ac;
+  border-top: 3px solid var(--global-theme-color);
   border-radius: 12px;
   background: var(--global-bg-color);
 
@@ -17,6 +21,22 @@
     max-width: 100%;
     height: auto;
   }
+
+  &[data-state="error"] {
+    .github-stats-metrics {
+      display: none;
+    }
+
+    .github-stats-fallback {
+      display: inline-flex;
+    }
+  }
+}
+
+html[data-theme="dark"] .github-stats {
+  --gh-tile-bg: rgba(255, 255, 255, 0.04);
+  --gh-tile-hover-bg: rgba(38, 152, 186, 0.12);
+  --gh-tile-hover-border: rgba(38, 152, 186, 0.35);
 }
 
 .github-stats-header {
@@ -42,12 +62,76 @@
 }
 
 .github-stats-summary {
-  display: block;
-  margin: 0.75rem -0.5rem 0;
+  margin: 0.9rem 0;
+}
 
-  img {
-    width: 100%;
-    max-width: 540px;
+.github-stats-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.github-stat-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.75rem;
+  background-color: var(--gh-tile-bg);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  text-decoration: none !important;
+  transition:
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    transform 0.16s ease;
+
+  &:hover {
+    background-color: var(--gh-tile-hover-bg);
+    border-color: var(--gh-tile-hover-border);
+    transform: translateY(-1px);
+
+    .github-stat-value {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.github-stat-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--global-text-color-light);
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 0.75rem;
+    opacity: 0.9;
+  }
+}
+
+.github-stat-value {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--global-text-color);
+  transition: color 0.16s ease;
+}
+
+.github-stats-fallback {
+  display: none;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: var(--global-theme-color);
+
+  i {
+    font-size: 0.75rem;
   }
 }
 

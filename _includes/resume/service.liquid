@@ -1,0 +1,13 @@
+{% assign service = include.entries | default: data[1] %}
+<ul class="cv-service-list">
+  {% for item in service %}
+    <li class="cv-service-item">
+      {% if item.role %}
+        <span class="cv-service-role">{{ item.role }}</span>
+        <span class="cv-service-venue">{{ item.venue }}</span>
+      {% else %}
+        <span class="cv-service-venue">{{ item }}</span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

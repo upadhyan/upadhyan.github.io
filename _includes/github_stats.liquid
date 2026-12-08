@@ -1,34 +1,72 @@
 {% assign github_username = site.data.socials.github_username %}
-<section class="github-stats" aria-labelledby="github-stats-title">
+<section class="github-stats" aria-labelledby="github-stats-title" data-github-user="{{ github_username }}">
   <div class="github-stats-header">
     <h2 id="github-stats-title"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</h2>
-    <a href="https://github.com/{{ github_username }}">@{{ github_username }}</a>
+    <a href="https://github.com/{{ github_username }}" target="_blank" rel="noopener noreferrer">@{{ github_username }}</a>
   </div>
-  <a
-    class="github-stats-summary"
-    href="https://github.com/{{ github_username }}"
-    aria-label="View {{ github_username }}'s GitHub profile and statistics"
-  >
-    <img
-      class="only-light"
-      src="https://github-readme-stats.vercel.app/api/?username={{ github_username }}&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=3c4133&icon_color=b509ac&title_color=b509ac&hide_rank=true&disable_animations=true"
-      alt="GitHub statistics: stars earned, commits in the last year, pull requests, issues, and repositories contributed to."
-      width="336"
-      height="165"
-      loading="lazy"
+
+  <div class="github-stats-summary">
+    <ul class="github-stats-metrics" aria-label="GitHub profile statistics">
+      <li>
+        <a
+          class="github-stat-tile"
+          href="https://github.com/{{ github_username }}?tab=repositories&sort=stargazers"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="github-stat-label"><i class="fa-regular fa-star" aria-hidden="true"></i> Stars</span>
+          <span class="github-stat-value" data-stat="stars">&mdash;</span>
+        </a>
+      </li>
+      <li>
+        <a
+          class="github-stat-tile"
+          href="https://github.com/{{ github_username }}?tab=repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="github-stat-label"><i class="fa-solid fa-book-bookmark" aria-hidden="true"></i> Repos</span>
+          <span class="github-stat-value" data-stat="repos">&mdash;</span>
+        </a>
+      </li>
+      <li>
+        <a
+          class="github-stat-tile"
+          href="https://github.com/{{ github_username }}?tab=repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="github-stat-label"><i class="fa-solid fa-code-fork" aria-hidden="true"></i> Forks</span>
+          <span class="github-stat-value" data-stat="forks">&mdash;</span>
+        </a>
+      </li>
+      <li>
+        <a
+          class="github-stat-tile"
+          href="https://github.com/{{ github_username }}?tab=followers"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="github-stat-label"><i class="fa-solid fa-users" aria-hidden="true"></i> Followers</span>
+          <span class="github-stat-value" data-stat="followers">&mdash;</span>
+        </a>
+      </li>
+    </ul>
+
+    <a
+      class="github-stats-fallback"
+      href="https://github.com/{{ github_username }}"
+      target="_blank"
+      rel="noopener noreferrer"
     >
-    <img
-      class="only-dark"
-      src="https://github-readme-stats.vercel.app/api/?username={{ github_username }}&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=eeeeee&icon_color=e891e2&title_color=e891e2&hide_rank=true&disable_animations=true"
-      alt="GitHub statistics: stars earned, commits in the last year, pull requests, issues, and repositories contributed to."
-      width="336"
-      height="165"
-      loading="lazy"
-    >
-  </a>
+      <span>View repositories &amp; activity on GitHub</span>
+      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+    </a>
+  </div>
+
   <div class="github-stats-calendar">
     <p>A year of building</p>
-    <a href="https://github.com/{{ github_username }}?tab=overview">
+    <a href="https://github.com/{{ github_username }}?tab=overview" target="_blank" rel="noopener noreferrer">
       <img
         src="https://ghchart.rshah.org/b509ac/{{ github_username }}"
         alt="{{ github_username }}'s GitHub contributions over the past year; darker squares indicate more activity. View the accessible contribution details on GitHub."
@@ -39,3 +77,4 @@
     </a>
   </div>
 </section>
+<script defer src="{{ '/assets/js/github-stats.js' | relative_url }}"></script>
