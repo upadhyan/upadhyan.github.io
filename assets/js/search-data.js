@@ -583,6 +583,11 @@ ninja.data = [{
           description: "",
           section: "Coffee",handler: () => {
               window.location.href = "/coffee/tanat_finca_milan/";
+            },},{id: "coffee-boysenberry-swirl",
+          title: 'Boysenberry Swirl',
+          description: "",
+          section: "Coffee",handler: () => {
+              window.location.href = "/coffee/tobys_estate_boysenberry_swirl/";
             },},{id: "coffee-worka-sakaro",
           title: 'Worka Sakaro',
           description: "",
