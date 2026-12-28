@@ -34,7 +34,7 @@
   }
 
   function applyStats(section, stats) {
-    const fields = ["stars", "repos", "forks", "followers"];
+    const fields = ["stars", "repos"];
     fields.forEach((field) => {
       const el = section.querySelector(`[data-stat="${field}"]`);
       if (el) {
@@ -59,13 +59,10 @@
     const repoList = Array.isArray(repos) ? repos : [];
 
     const stars = repoList.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
-    const forks = repoList.reduce((sum, repo) => sum + (repo.forks_count || 0), 0);
 
     return {
       stars,
       repos: typeof user.public_repos === "number" ? user.public_repos : repoList.length,
-      forks,
-      followers: typeof user.followers === "number" ? user.followers : 0,
     };
   }
 

@@ -51,6 +51,11 @@
   grid-area: profile;
   font-size: 0.875rem;
 
+  @media (min-width: 768px) {
+    position: sticky;
+    top: 5.5rem;
+  }
+
   figure {
     margin: 0 0 1.25rem;
   }

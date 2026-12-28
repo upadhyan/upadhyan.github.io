@@ -19,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: false
-  limit: 3
+  limit: 5
 
 latest_posts:
   enabled: False
