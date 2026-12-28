@@ -619,7 +619,12 @@ ninja.data = [{
           section: "News",},{id: "news-catch-me-at-neurips-26-presenting-our-work-literati-towards-anytime-optimal-shape-generalized-trees-via-ao",
           title: 'Catch me at NeurIPS ‘26 presenting our work “Literati: Towards Anytime Optimal Shape...',
           description: "",
-          section: "News",},{id: "projects-project-1",
+          section: "News",},{id: "news-literati-accepted-at-multirobust-aaai-2027",
+          title: 'Literati Accepted at MultiRobust@AAAI 2027',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_8/";
+            },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
